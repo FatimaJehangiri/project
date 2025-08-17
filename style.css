@@ -1,0 +1,225 @@
+/* Updated Color Variables with Neutral Palette */
+:root {
+    /* Teal accent colors (keeping as your brand color) */
+    --teal-primary: #008080;
+    --teal-light: #4da6a6;
+    --teal-dark: #006666;
+    
+    /* Neutral color palette */
+    --neutral-dark: #333333;
+    --neutral-medium: #666666;
+    --neutral-light: #999999;
+    --neutral-extra-light: #e0e0e0;
+    
+    /* Background colors */
+    --bg-primary: #f8f8f8;
+    --bg-secondary: #ffffff;
+    
+    /* Text colors */
+    --text-dark: var(--neutral-dark);
+    --text-medium: var(--neutral-medium);
+    --text-light: var(--neutral-light);
+    
+    /* Borders and dividers */
+    --border-color: #eaeaea;
+    
+    /* Semantic colors */
+    --success: #4caf50;
+    --warning: #ff9800;
+    --error: #f44336;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    
+    /* Teal background with transparency */
+    --teal-bg: rgba(0, 128, 128, 0.08);
+}
+
+/* Update Base Styles */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-dark);
+}
+
+/* Header Styles */
+header {
+    background-color: var(--bg-secondary);
+    box-shadow: var(--shadow-sm);
+}
+
+.logo p {
+    color: var(--text-medium);
+}
+
+/* Navigation */
+nav a {
+    color: var(--text-dark);
+}
+
+nav a:hover {
+    color: var(--teal-primary);
+}
+
+/* Cards and Articles */
+.card {
+    background-color: var(--bg-secondary);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+}
+
+.featured-article article {
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Text Styles */
+.meta, .read-time {
+    color: var(--text-medium);
+}
+
+/* Timeline */
+.timeline::before {
+    background-color: var(--neutral-extra-light);
+}
+
+.timeline-date {
+    background-color: var(--neutral-medium);
+    color: white;
+}
+
+/* Newsletter Section */
+.newsletter {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+#subscribe-form input {
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-primary);
+}
+
+/* Footer */
+footer {
+    background-color: var(--neutral-dark);
+    color: white;
+}
+
+.footer-section p, 
+.footer-section ul li a {
+    color: var(--neutral-extra-light);
+}
+
+/* Article Page */
+.article-content {
+    background-color: var(--bg-secondary);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+blockquote {
+    border-left: 4px solid var(--neutral-extra-light);
+    color: var(--text-medium);
+}
+
+/* Tables */
+table {
+    border: 1px solid var(--border-color);
+}
+
+th, td {
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--bg-primary);
+}
+
+/* Team Section */
+.team-member {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+/* Mission Section */
+.mission-section {
+    background-color: var(--neutral-dark);
+    color: white;
+}
+
+/* Buttons */
+button, .button {
+    background-color: var(--teal-primary);
+    color: white;
+    border: none;
+}
+
+button:hover, .button:hover {
+    background-color: var(--teal-dark);
+}
+
+/* Update the teal-bg utility class */
+.teal-bg {
+    background-color: var(--teal-bg);
+    color: var(--teal-primary);
+    border: 1px solid rgba(0, 128, 128, 0.1);
+}
+
+/* Update the teal-text utility class */
+.teal-text {
+    color: var(--teal-primary);
+}
+
+/* Update category tags */
+.category {
+    background-color: var(--bg-primary);
+    color: var(--teal-primary);
+    border: 1px solid var(--border-color);
+}
+
+/* Add these new utility classes */
+.neutral-bg {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+}
+
+.light-bg {
+    background-color: var(--bg-secondary);
+}
+
+/* Update hover effects */
+.card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+a:hover {
+    color: var(--teal-primary);
+}
+
+/* Update dark mode */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --neutral-dark: #f0f0f0;
+        --neutral-medium: #cccccc;
+        --neutral-light: #999999;
+        --neutral-extra-light: #444444;
+        --bg-primary: #121212;
+        --bg-secondary: #1e1e1e;
+        --border-color: #333333;
+        --text-dark: #f0f0f0;
+        --text-medium: #cccccc;
+        --text-light: #999999;
+    }
+    
+    .card, .featured-article article, .article-content {
+        border-color: var(--border-color);
+    }
+    
+    .teal-bg {
+        background-color: rgba(0, 128, 128, 0.2);
+    }
+}
